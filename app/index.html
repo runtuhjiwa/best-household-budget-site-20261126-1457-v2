@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NestEgg — Household Budget Planner</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true">◉</span>
+    <div>
+      <h1>NestEgg</h1>
+      <p class="brand-sub">Household Budget Planner</p>
+    </div>
+  </div>
+  <nav class="mainnav" aria-label="Sections">
+    <a href="#/" data-route="">Dashboard</a>
+    <a href="#/planner" data-route="planner">Planner</a>
+    <a href="#/transactions" data-route="transactions">Transactions</a>
+    <a href="#/insights" data-route="insights">Insights</a>
+  </nav>
+  <div class="household">
+    <span class="household-label">Household</span>
+    <strong>The Hartono Family</strong>
+  </div>
+</header>
+
+<main id="view" class="view" aria-live="polite"></main>
+
+<footer class="foot">
+  <p>NestEgg keeps your household budget on this device only — every figure is stored in your browser's local storage, nothing is sent anywhere.</p>
+  <p><button id="reset-data" type="button" class="linklike">Reset to sample data</button> · <button id="export-data" type="button" class="linklike">Export my data (JSON)</button></p>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
